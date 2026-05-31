@@ -36,16 +36,16 @@
 #define STREAM_FPS         25     // target MJPEG frames per second
 
 // ── WiFi credentials ─────────────────────────────────────────────────────────
-#define WIFI_SSID  "HUAWEI-2.4G-Ub9D"
-#define WIFI_PASS  "HbM6kyXs"
+#define WIFI_SSID  "input-wifi-ssid-here"
+#define WIFI_PASS  "input-wifi-password-here"
 
 // ── Telegram bot ─────────────────────────────────────────────────────────────
 // Setup: message @BotFather → /newbot → copy token below.
 // Then message your bot once, open:
 //   https://api.telegram.org/bot<TOKEN>/getUpdates
 // Copy the numeric "id" value from "chat" into TELEGRAM_CHAT_ID.
-#define TELEGRAM_BOT_TOKEN  "8562497528:AAHlRh_uheS0lIpEV1Ufgv2i-UhOggt0AZI"
-#define TELEGRAM_CHAT_ID    "8846998659"
+#define TELEGRAM_BOT_TOKEN  "input-telegram-bot-token-here"
+#define TELEGRAM_CHAT_ID    "input-telegram-chat-id-here"
 #define TELEGRAM_COOLDOWN_MS  30000   // min ms between Telegram alerts
 
 // ─────────────────────────────────────────────────────────────────────────────
